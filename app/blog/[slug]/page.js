@@ -17,7 +17,7 @@ export async function generateMetadata({ params }) {
   const post = findPost((await params).slug);
   if (!post) return {};
   const { title, description, keywords } = post;
-  const image = { url: post.image, width: 1200, height: 630, alt: 'Get Found. Get Called. Get Hired. For 2027 batch freshers, by Sayan Paul.' };
+  const image = { url: post.image, width: 1200, height: 630, alt: post.imageAlt };
   return {
     title, description, keywords, authors: [{ name: 'Sayan Paul', url: 'https://sayanpaul.in' }],
     alternates: { canonical: post.path },
@@ -40,20 +40,20 @@ export default async function BlogPost({ params }) {
   ];
   return <><a className="skip" href="#guide-main">Skip to guide</a><div className="topline"><span>NOTES FROM THE WORKBENCH</span><span>BY SAYAN PAUL</span></div><SiteHeader activePage="writing" />
     <main id="guide-main" className="wrap guide-page" lang="en-IN">
-      <nav className="guide-breadcrumb mono" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog">Blog</a><span aria-hidden="true">/</span><span aria-current="page">2027 fresher guide</span></nav>
+      <nav className="guide-breadcrumb mono" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog">Blog</a><span aria-hidden="true">/</span><span aria-current="page">{post.breadcrumb}</span></nav>
       <article>
         <header className="guide-header">
-          <p className="mono guide-kicker">2027 FRESHERS JOB SEARCH GUIDE</p>
+          <p className="mono guide-kicker">{post.eyebrow}</p>
           <h1>{post.title}</h1>
-          <p className="guide-deck">How recruiters actually search for candidates, how to rank higher on Naukri and LinkedIn, and how to prepare for the interview that follows.</p>
+          <p className="guide-deck">{post.deck}</p>
           <div className="guide-byline"><a href="/about">Sayan Paul</a><span>Published <time dateTime={post.date}>{dateLabel(post.date)}</time></span><span>Last updated <time dateTime={post.updated}>{dateLabel(post.updated)}</time></span><span>{minutes} min read</span></div>
           <a className="button dark guide-download" href={post.pdf} download>Download the PDF <span aria-hidden="true">↓</span></a>
-          <Image className="guide-cover" src="/guides/get-found-get-hired-2027-cover.webp" loading="eager" fetchPriority="high" alt="Get Found. Get Called. Get Hired. A practical guide for 2027 batch freshers by Sayan Paul, on a dark navy cover." width={1200} height={630} sizes="(max-width: 800px) 100vw, 900px" />
-          <p className="guide-cover-note">Full stack developer, Kolkata · <a href="/">sayanpaul.in</a><br />Written from my own job hunt, November 2026</p>
+          <Image className="guide-cover" src={post.cover} loading="eager" fetchPriority="high" alt={post.imageAlt} width={1200} height={630} sizes="(max-width: 800px) 100vw, 900px" />
+          <p className="guide-cover-note">Full stack developer, Kolkata · <a href="/">sayanpaul.in</a><br />{post.coverNote}</p>
         </header>
         <div className="guide-layout">
           <nav className="guide-toc" aria-label="Table of contents"><p className="mono">IN THIS GUIDE</p><ol>{toc.map(item => <li key={item.id}><a href={'#' + item.id}>{item.title}</a></li>)}</ol></nav>
-          <div className="guide-content"><GuideMarkdown>{body}</GuideMarkdown><div className="guide-end"><p>Get Found. Get Called. Get Hired.</p><a className="button dark guide-download" href={post.pdf} download>Download the PDF <span aria-hidden="true">↓</span></a><a href="/blog">Back to the blog ↗</a></div></div>
+          <div className="guide-content"><GuideMarkdown>{body}</GuideMarkdown><div className="guide-end"><p>{post.endTitle}</p><a className="button dark guide-download" href={post.pdf} download>Download the PDF <span aria-hidden="true">↓</span></a><a href="/blog">Back to the blog ↗</a></div></div>
         </div>
       </article>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />

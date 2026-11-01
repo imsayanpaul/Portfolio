@@ -1,5 +1,32 @@
 [
   {
+    "slug": "free-job-hunting-assistant-n8n",
+    "path": "/blog/free-job-hunting-assistant-n8n",
+    "title": "n8n Job Search Automation: A Free Job Hunting Assistant",
+    "description": "How I built free n8n job search automation to rank jobs, track applications in Google Sheets, label Gmail replies, and send daily digests with Gemini AI.",
+    "date": "2026-11-02",
+    "updated": "2026-11-02",
+    "published": true,
+    "image": "/guides/n8n-job-hunter-og.png",
+    "cover": "/guides/n8n-job-hunter-cover.webp",
+    "imageAlt": "Free job hunting assistant with n8n: Job Hunter and Inbox Assistant connected through Google Sheets, by Sayan Paul.",
+    "pdf": "/guides/free-job-hunting-assistant-n8n.pdf",
+    "eyebrow": "BUILD LOG / N8N AUTOMATION",
+    "breadcrumb": "n8n job hunting assistant",
+    "deck": "My free n8n job search automation finds and ranks jobs, tracks applications in Google Sheets, and turns Gmail replies into a daily follow-up digest.",
+    "coverNote": "Written from my own job hunt, November 2026",
+    "endTitle": "I Built a Free Job Hunting Assistant with n8n",
+    "keywords": [
+      "n8n job search automation",
+      "free n8n job search workflow",
+      "job application tracker Google Sheets",
+      "Gmail job application tracking",
+      "AI job matching Gemini",
+      "n8n job hunting assistant",
+      "fresher job search automation"
+    ]
+  },
+  {
     "slug": "job-search-guide-2027-freshers",
     "path": "/blog/job-search-guide-2027-freshers",
     "title": "Job Search Guide for 2027 Freshers: Get Found, Get Hired",
@@ -18,7 +45,14 @@
       "off campus jobs for 2027 batch",
       "fresher interview questions",
       "resume tips for freshers India"
-    ]
+    ],
+    "cover": "/guides/get-found-get-hired-2027-cover.webp",
+    "imageAlt": "Get Found. Get Called. Get Hired. For 2027 batch freshers, by Sayan Paul.",
+    "eyebrow": "2027 FRESHERS JOB SEARCH GUIDE",
+    "breadcrumb": "2027 fresher guide",
+    "deck": "How recruiters actually search for candidates, how to rank higher on Naukri and LinkedIn, and how to prepare for the interview that follows.",
+    "coverNote": "Written from my own job hunt, November 2026",
+    "endTitle": "Get Found. Get Called. Get Hired."
   },
   {
     "slug": "the-four-mirror-laws",
