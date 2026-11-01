@@ -1,6 +1,5 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import SiteHeader from '../../site-header';
 import Markdown from '../_components/markdown';
@@ -47,7 +46,7 @@ export default async function WritingPage({ params }) {
   }
   return <><a className="skip" href="#writing-main">Skip to writing</a><div className="topline"><span>NOTES FROM THE WORKBENCH</span><span>BY SAYAN PAUL</span></div><SiteHeader activePage="writing" />
     {page.subject ? <SubjectReader data={page.subject} /> : <main className="wrap writing-page" id="writing-main">
-      {page.article ? <article className="article-body"><Link className="mono" href="/blog">← BACK TO BLOG</Link><header className="article-header"><span className="mono">{page.article.date} · BY SAYAN PAUL</span><h1>{page.article.title}</h1><p>{page.article.description}</p></header><Markdown>{body}</Markdown></article> : <WritingCollection subjects={subjects} articles={published} activeTab={page.tab} />}
+      {page.article ? <article className="article-body"><a className="mono" href="/blog">← BACK TO BLOG</a><header className="article-header"><span className="mono">{page.article.date} · BY SAYAN PAUL</span><h1>{page.article.title}</h1><p>{page.article.description}</p></header><Markdown>{body}</Markdown></article> : <WritingCollection subjects={subjects} articles={published} activeTab={page.tab} />}
     </main>}
-    <footer className="wrap study-footer"><span>© 2026 Sayan Paul</span><div><Link href="/writing">All writing ↗</Link><Link href="/">Portfolio ↗</Link></div></footer></>;
+    <footer className="wrap study-footer"><span>© 2026 Sayan Paul</span><div><a href="/writing">All writing ↗</a><a href="/">Portfolio ↗</a></div></footer></>;
 }
