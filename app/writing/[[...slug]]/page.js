@@ -14,7 +14,7 @@ import 'katex/dist/katex.min.css';
 const published = articles.filter(article => article.published === true);
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return [{ slug: [] }, { slug: ['articles'] }, ...subjects.map(subject => ({ slug: ['notes', subject.slug] })), ...published.map(article => ({ slug: [article.slug] }))];
+  return [{ slug: [] }, { slug: ['articles'] }, ...subjects.map(subject => ({ slug: ['notes', subject.slug] })), ...published.filter(article => !article.path).map(article => ({ slug: [article.slug] }))];
 }
 function resolve(slug) {
   if (!slug.length) return { kind: 'collection', tab: 'notes' };
@@ -23,7 +23,7 @@ function resolve(slug) {
     const subject = getSubject(slug[1]);
     if (subject) return { kind: 'subject', subject };
   }
-  const article = slug.length === 1 ? published.find(item => item.slug === slug[0]) : null;
+  const article = slug.length === 1 ? published.find(item => !item.path && item.slug === slug[0]) : null;
   if (article) return { kind: 'article', article };
   return null;
 }
@@ -33,7 +33,7 @@ export async function generateMetadata({ params }) {
   if (!page) return {};
   const title = page.subject ? `${page.subject.name} Notes (${page.subject.code}) — MAKAUT BCA Semester 7` : page.article ? page.article.title + ' — Sayan Paul' : page.tab === 'notes' ? 'MAKAUT BCA Semester 7 Notes — All Subjects | Sayan Paul' : 'Blog — Sayan Paul';
   const description = page.subject ? `Free MAKAUT BCA Semester 7 ${page.subject.name} notes (${page.subject.code}): ${page.subject.count} answers and practicals, organised by module. Student-written study material by Sayan Paul.` : page.article?.description || (page.tab === 'notes' ? 'Study MAKAUT BCA Sem 7 with free subject notes, questions, answers and lab practicals. Cyber Security, Machine Learning, Research Methodology and more.' : 'Personal reflections and stories about building software, learning, and everyday life. By Sayan Paul.');
-  const url = '/writing' + (slug.length ? '/' + slug.join('/') : '');
+  const url = page.kind === 'collection' && page.tab === 'articles' ? '/blog' : '/writing' + (slug.length ? '/' + slug.join('/') : '');
   return { title, description, alternates: { canonical: url }, twitter: { card: 'summary_large_image', title, description }, openGraph: { title, description, url, type: page.article ? 'article' : 'website', images: ['/opengraph-image.png'] } };
 }
 export default async function WritingPage({ params }) {
@@ -47,7 +47,7 @@ export default async function WritingPage({ params }) {
   }
   return <><a className="skip" href="#writing-main">Skip to writing</a><div className="topline"><span>NOTES FROM THE WORKBENCH</span><span>BY SAYAN PAUL</span></div><SiteHeader activePage="writing" />
     {page.subject ? <SubjectReader data={page.subject} /> : <main className="wrap writing-page" id="writing-main">
-      {page.article ? <article className="article-body"><Link className="mono" href="/writing/articles">← BACK TO BLOG</Link><header className="article-header"><span className="mono">{page.article.date} · BY SAYAN PAUL</span><h1>{page.article.title}</h1><p>{page.article.description}</p></header><Markdown>{body}</Markdown></article> : <WritingCollection subjects={subjects} articles={published} activeTab={page.tab} />}
+      {page.article ? <article className="article-body"><Link className="mono" href="/blog">← BACK TO BLOG</Link><header className="article-header"><span className="mono">{page.article.date} · BY SAYAN PAUL</span><h1>{page.article.title}</h1><p>{page.article.description}</p></header><Markdown>{body}</Markdown></article> : <WritingCollection subjects={subjects} articles={published} activeTab={page.tab} />}
     </main>}
     <footer className="wrap study-footer"><span>© 2026 Sayan Paul</span><div><Link href="/writing">All writing ↗</Link><Link href="/">Portfolio ↗</Link></div></footer></>;
 }
