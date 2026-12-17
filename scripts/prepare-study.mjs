@@ -26,8 +26,7 @@ const normalize = text => text
   .replace(/<date[^>]*>(.*?)<\/date>/g, '$1')
   .trim();
 
-await fs.mkdir(path.join(root, 'content/study'), { recursive: true });
-await fs.mkdir(path.join(root, 'public/study/diagrams'), { recursive: true });
+await fs.mkdir(path.join(root, 'content/study/diagrams'), { recursive: true });
 const downloadFile = process.argv[2];
 if (downloadFile) {
   const files = JSON.parse(await fs.readFile(downloadFile, 'utf8'));
@@ -36,7 +35,7 @@ if (downloadFile) {
     if (!name || !/^[\w.-]+$/.test(name)) throw new Error('Invalid asset name');
     const response = await fetch(item.url);
     if (!response.ok) throw new Error('Could not download ' + name + ': ' + response.status);
-    await fs.writeFile(path.join(root, 'public/study/diagrams', name), Buffer.from(await response.arrayBuffer()));
+    await fs.writeFile(path.join(root, 'content/study/diagrams', name), Buffer.from(await response.arrayBuffer()));
   }
 }
 
@@ -100,4 +99,4 @@ for (const [name, slug, code, description] of definitions) {
   console.log(name + ': ' + count + ' questions, ' + (modules.length - 1) + ' sections');
 }
 await fs.writeFile(path.join(root, 'content/study/index.json'), JSON.stringify(summaries, null, 2) + '\n');
-await fs.writeFile(path.join(root, 'public/study/search-index.json'), JSON.stringify(search));
+await fs.writeFile(path.join(root, 'content/study/search-index.json'), JSON.stringify(search));
