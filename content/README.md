@@ -1,17 +1,16 @@
 # The open notebook
 
-## Archived study notes
-
-The study notes are kept in the repository only. The site lists articles at /writing and /blog. It does not generate subject pages or publish the search index or diagrams.
+## Study content
 
 The seven Semester 7 subjects were imported from Sayan's Notion SEM 7 database on 27 October 2026.
 
 - notion/sem7.json is the Notion connector snapshot with temporary attachment signing parameters removed.
 - study/*.json contains the reader content, grouped into modules and questions.
-- study/diagrams/ contains the ten original SVG illustrations downloaded from Notion.
-- study/search-index.json is the generated full-text search index.
+- ../public/study/diagrams/ contains the ten original SVG illustrations downloaded from Notion.
+- ../public/study/search-index.json is the generated full-text search index.
 
-To refresh the archive, retrieve the same seven Notion pages into the snapshot, download any new image attachments, and run
+The website serves this content directly. Readers do not need a Notion account.
+This is a snapshot, not an automatic live sync. To refresh it, retrieve the same seven Notion pages into the snapshot, resolve/download any new image attachments, and run:
 
     node scripts/prepare-study.mjs
 
@@ -33,9 +32,9 @@ Articles support headings, links, images, lists, tables, code blocks, LaTeX math
 
 Drafts (published: false) are excluded from the public article list, generated pages, and sitemap. No example articles are published.
 
-## Archived live reader count
+## Live reader count
 
-The archived reader used Supabase Realtime Presence in project ubdxfaedqlezdtbglnfo. The blog does not load this feature.
+Study pages use Supabase Realtime Presence in project ubdxfaedqlezdtbglnfo.
 The browser publishable key in live-readers.js is intentionally public; no secret key or database table is used.
 The badge estimates active browsers across the notes landing page and all subjects, including the current visitor.
 Only visible tabs participate. An anonymous random localStorage ID deduplicates tabs in the same browser; storage-blocked tabs count separately. Different browsers/devices count separately. Disconnects can take a moment to propagate.
