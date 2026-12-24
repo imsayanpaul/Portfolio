@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import SiteHeader from '../../site-header';
 import articles from '../../../content/articles/index.json';
 import GuideMarkdown, { headingId } from '../_components/guide-markdown';
+import Chalisa from '../_components/chalisa';
 import '../guide.css';
 
 const posts = articles.filter(post => post.published && post.path?.startsWith('/blog/'));
@@ -29,19 +30,20 @@ export async function generateMetadata({ params }) {
 export default async function BlogPost({ params }) {
   const post = findPost((await params).slug);
   if (!post) notFound();
-  const body = fs.readFileSync(path.join(process.cwd(), 'content/articles', post.slug + '.md'), 'utf8');
+  const isChalisa = post.format === 'chalisa';
+  const body = isChalisa ? '' : fs.readFileSync(path.join(process.cwd(), 'content/articles', post.slug + '.md'), 'utf8');
   const toc = [...body.matchAll(/^## (.+)$/gm)].map(([, title]) => ({ title, id: headingId(title) }));
   const minutes = Math.ceil(body.split(/\s+/).length / 220);
   const url = siteUrl + post.path;
   const dateLabel = value => new Date(value + 'T00:00:00+05:30').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' });
   const schema = [
-    { '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': url + '#article', headline: post.title, description: post.description, author: { '@type': 'Person', name: 'Sayan Paul', url: 'https://sayanpaul.in' }, datePublished: post.date + 'T00:00:00+05:30', dateModified: post.updated + 'T00:00:00+05:30', image: [siteUrl + post.image], mainEntityOfPage: { '@type': 'WebPage', '@id': url }, url, inLanguage: 'en-IN', keywords: post.keywords },
+    { '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': url + '#article', headline: post.title, description: post.description, author: { '@type': 'Person', name: 'Sayan Paul', url: 'https://sayanpaul.in' }, datePublished: post.date + 'T00:00:00+05:30', dateModified: post.updated + 'T00:00:00+05:30', image: [siteUrl + post.image], mainEntityOfPage: { '@type': 'WebPage', '@id': url }, url, inLanguage: post.language || 'en-IN', keywords: post.keywords },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl }, { '@type': 'ListItem', position: 2, name: 'Blog', item: siteUrl + '/blog' }, { '@type': 'ListItem', position: 3, name: post.title, item: url }] },
   ];
   return <><a className="skip" href="#guide-main">Skip to guide</a><div className="topline"><span>NOTES FROM THE WORKBENCH</span><span>BY SAYAN PAUL</span></div><SiteHeader activePage="writing" />
     <main id="guide-main" className="wrap guide-page" lang="en-IN">
       <nav className="guide-breadcrumb mono" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog">Blog</a><span aria-hidden="true">/</span><span aria-current="page">{post.breadcrumb}</span></nav>
-      <article>
+      {isChalisa ? <Chalisa post={post} date={dateLabel(post.date)} /> : <article>
         <header className="guide-header">
           <p className="mono guide-kicker">{post.eyebrow}</p>
           <h1>{post.title}</h1>
@@ -55,7 +57,7 @@ export default async function BlogPost({ params }) {
           <nav className="guide-toc" aria-label="Table of contents"><p className="mono">IN THIS GUIDE</p><ol>{toc.map(item => <li key={item.id}><a href={'#' + item.id}>{item.title}</a></li>)}</ol></nav>
           <div className="guide-content"><GuideMarkdown>{body}</GuideMarkdown><div className="guide-end"><p>{post.endTitle}</p><a className="button dark guide-download" href={post.pdf} download>Download the PDF <span aria-hidden="true">↓</span></a><a href="/blog">Back to the blog ↗</a></div></div>
         </div>
-      </article>
+      </article>}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
     </main><footer className="wrap mono"><span>© 2026 Sayan Paul</span><a href="/#work">Explore my projects ↗</a><a href="/blog">More writing ↗</a></footer></>;
 }

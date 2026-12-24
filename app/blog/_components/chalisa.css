@@ -1,0 +1,71 @@
+.chalisa {
+  --saffron: #a23614;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+html[data-theme=dark] .chalisa { --saffron: #ffab78; }
+.chalisa-intro {
+  display: grid;
+  grid-template-columns: 1fr 29%;
+  align-items: center;
+  gap: 6%;
+  margin: 60px 0;
+}
+.chalisa-intro img { width: 100%; height: auto; }
+.chalisa .mono { color: var(--saffron); letter-spacing: .09em; }
+.chalisa h1 {
+  font: 500 clamp(44px, 6.4vw, 84px)/1.1 var(--font-display), sans-serif;
+  letter-spacing: -.055em;
+  margin: 20px 0 26px;
+}
+.chalisa h1 em {
+  display: block;
+  color: var(--saffron);
+  font: italic .52em/1.3 Georgia, serif;
+  letter-spacing: -.03em;
+}
+.chalisa-intro p:not(.mono), .chalisa-reflection p { font-size: 17px; line-height: 1.75; margin-top: 12px; }
+.chalisa-actions { display: flex; gap: 16px 24px; align-items: center; flex-wrap: wrap; margin-top: 26px; color: var(--muted); font-size: 13px; }
+.chalisa-actions .button { background: var(--saffron); color: var(--paper); }
+.chalisa-layout { display: grid; grid-template-columns: 250px minmax(0,1fr); gap: 8%; align-items: start; border-top: 1px solid var(--line); padding-top: 34px; }
+.chalisa-index { position: sticky; top: 30px; font-size: 13px; }
+.chalisa-index>div { display: flex; justify-content: space-between; margin: 14px 0 24px; }
+.chalisa-index>div a { padding-block: 5px; border-bottom: 1px solid var(--line); }
+.chalisa-index ol { list-style: none; display: grid; grid-template-columns: repeat(5,1fr); padding: 0; gap: 5px; margin: 14px 0 0; }
+.chalisa-index li a { display: grid; place-items: center; border: 1px solid var(--line); min-height: 39px; font: 13px var(--font-mono), monospace; }
+.chalisa-index li a:hover, .chalisa-index li a:focus-visible { color: var(--paper); background: var(--saffron); }
+.chalisa h2 { font: 500 clamp(28px, 3vw, 38px)/1.25 var(--font-display),sans-serif; letter-spacing: -.04em; }
+.chalisa section+section { margin-top: 58px; }
+.chalisa-verse { margin-top: 22px; padding: 22px 0 5px; border-top: 1px solid var(--line); }
+.chalisa-verse:target { border-color: var(--saffron); }
+.chalisa-verse h3 { text-transform: uppercase; font-weight: 500; }
+.chalisa-verse h3 span { opacity: .6; }
+.chalisa-line { margin-top: 22px; }
+.chalisa-line p:first-child { color: var(--muted); font-size: 20px; line-height: 1.6; }
+.chalisa-line p:nth-child(2) { color: var(--saffron); font: bold 23px/1.4 Georgia,serif; margin: 2px 0 5px; }
+.chalisa-line p:last-child { font-size: 17px; line-height: 1.7; }
+.chalisa-back { display: inline-block; margin-top: 16px; color: var(--muted); font-size: 13px; padding-block: 8px; }
+.chalisa-reflection { padding-block: 32px; border-block: 1px solid var(--line); }
+.chalisa-reflection h3 { font-size: 16px; margin-top: 26px; }
+.chalisa-reflection ul { padding-left: 18px; font-size: 14px; line-height: 2; }
+.chalisa-intro p a, .chalisa-reflection a, .chalisa a:not(.button):hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-height: 570px) { .chalisa-index { position: static; } }
+@media (max-width: 850px) {
+  .chalisa-layout { grid-template-columns: 1fr; gap: 36px; padding-top: 24px; }
+  .chalisa-index { position: static; }
+  .chalisa-index>div { justify-content: start; gap: 24px; margin: 8px 0 18px; }
+  .chalisa-index ol { grid-template-columns: repeat(10,1fr); }
+  .chalisa-intro { margin-block: 36px; gap: 3%; grid-template-columns: 1fr 24%; }
+}
+@media (max-width: 600px) {
+  .chalisa-intro { display: block; position: relative; margin-block: 32px; }
+  .chalisa-intro img { position: absolute; top: -16px; right: 0; width: 56px; }
+  .chalisa-intro .mono { font-size: 9px; }
+  .chalisa h1 { margin: 28px 0 18px; font-size: clamp(32px, 10.7vw, 55px); }
+  .chalisa-intro p:not(.mono), .chalisa-line p:last-child, .chalisa-reflection p { font-size: 16px; }
+  .chalisa-actions { gap: 14px; font-size: 12px; }
+  .chalisa-index ol { grid-template-columns: repeat(8,1fr); gap: 4px; }
+  .chalisa-line p:nth-child(2) { font-size: 20px; }
+  .chalisa-line p:first-child { font-size: 18px; }
+}
+@media (max-width: 360px) { .chalisa-index ol { grid-template-columns: repeat(5,1fr); } }

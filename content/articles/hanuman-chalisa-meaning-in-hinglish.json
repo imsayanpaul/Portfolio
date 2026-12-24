@@ -1,0 +1,611 @@
+{
+  "groups": [
+    {
+      "title": "Shuruaat ke dohe",
+      "verses": [
+        [
+          {
+            "text": "श्रीगुरु चरन सरोज रज",
+            "roman": "Shri Guru charan saroj raj",
+            "meaning": "Main Guru ji ke kamal jaise charanon ki dhool leta hoon."
+          },
+          {
+            "text": "निज मनु मुकुरु सुधारि।",
+            "roman": "Nij manu mukuru sudhaari",
+            "meaning": "Usse apne mann ka aaina saaf karta hoon, taaki sach saaf dikh sake."
+          },
+          {
+            "text": "बरनउँ रघुबर बिमल जसु",
+            "roman": "Baranaun Raghubar bimal jasu",
+            "meaning": "Ab main Shri Ram ki nirmal mahima ka gungaan karta hoon."
+          },
+          {
+            "text": "जो दायकु फल चारि॥",
+            "roman": "Jo daayaku phal chaari",
+            "meaning": "Isse jeevan ke chaar goals poore hote hain. Ye hain dharm (sahi karm), arth (dhan), kaam (ichchha ki poorti) aur moksh (mukti)."
+          }
+        ],
+        [
+          {
+            "text": "बुद्धिहीन तनु जानिके",
+            "roman": "Buddhiheen tanu jaanike",
+            "meaning": "Main maanta hoon ki meri samajh seemit hai."
+          },
+          {
+            "text": "सुमिरौं पवन-कुमार।",
+            "roman": "Sumiraun Pavan Kumar",
+            "meaning": "Isliye main Pavan Dev ke putra Hanuman ji ko yaad karta hoon."
+          },
+          {
+            "text": "बल बुद्धि विद्या देहु मोहिं",
+            "roman": "Bal buddhi vidya dehu mohi",
+            "meaning": "Mujhe taakat, sahi faisla lene ki samajh aur gyaan dijiye."
+          },
+          {
+            "text": "हरहु कलेस बिकार॥",
+            "roman": "Harahu kales bikaar",
+            "meaning": "Mere dukh aur mann ki buraiyan, jaise gussa aur laalach, door kijiye."
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Hanuman ji ka parichay",
+      "verses": [
+        [
+          {
+            "text": "जय हनुमान ज्ञान गुन सागर।",
+            "roman": "Jai Hanuman gyaan gun saagar",
+            "meaning": "Hanuman ji, aapki jai ho! Samundar ki tarah aapke gyaan aur achchhe gunon ki koi seema nahi hai."
+          },
+          {
+            "text": "जय कपीस तिहुँ लोक उजागर॥",
+            "roman": "Jai Kapees tihun lok ujaagar",
+            "meaning": "Hey vaanaron ke swami, aapki jai ho! Aapki mahima swarg, dharti aur paataal, teenon lokon mein phaili hai."
+          }
+        ],
+        [
+          {
+            "text": "राम दूत अतुलित बल धामा।",
+            "roman": "Ram doot atulit bal dhaama",
+            "meaning": "Aap Shri Ram ke doot, yaani unke messenger hain. Taakat mein koi aapki barabari nahi kar sakta."
+          },
+          {
+            "text": "अंजनि पुत्र पवनसुत नामा॥",
+            "roman": "Anjani putra Pavansut naama",
+            "meaning": "Aap Maa Anjani ke bete hain. Aapko Pavansut, yaani Pavan Dev ka putra, bhi kehte hain."
+          }
+        ],
+        [
+          {
+            "text": "महाबीर बिक्रम बजरंगी।",
+            "roman": "Mahabeer bikram Bajrangi",
+            "meaning": "Aap bahut veer aur shaktishaali hain. Aapka shareer vajra jaisa mazboot hai, isliye aapko Bajrangi kehte hain."
+          },
+          {
+            "text": "कुमति निवार सुमति के संगी॥",
+            "roman": "Kumati nivaar sumati ke sangi",
+            "meaning": "Aap galat soch door karte hain aur sahi soch ka saath dete hain."
+          }
+        ],
+        [
+          {
+            "text": "कंचन बरन बिराज सुबेसा।",
+            "roman": "Kanchan baran biraaj subesa",
+            "meaning": "Aapka rang sone jaisa chamakta hai aur sundar kapde aap par khoob jachte hain."
+          },
+          {
+            "text": "कानन कुंडल कुंचित केसा॥",
+            "roman": "Kaanan kundal kunchit kesa",
+            "meaning": "Aapke kaanon mein kundal hain aur aapke baal ghunghraale hain."
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Shri Ram ki seva",
+      "verses": [
+        [
+          {
+            "text": "हाथ बज्र औ ध्वजा बिराजै।",
+            "roman": "Haath bajra au dhwaja biraajai",
+            "meaning": "Aapke ek haath mein vajra jaisa shaktishaali hathiyaar hai aur doosre mein dhwaja, yaani jhanda."
+          },
+          {
+            "text": "काँधे मूँज जनेऊ साजै॥",
+            "roman": "Kaandhe moonj janeu saajai",
+            "meaning": "Kandhe par moonj ghaas se bana janeu, yaani pavitra dhaaga, saja hai."
+          }
+        ],
+        [
+          {
+            "text": "शंकर सुवन केसरी नंदन।",
+            "roman": "Shankar suvan Kesari nandan",
+            "meaning": "Aapko Bhagwan Shiv ka ansh maana jaata hai. Aap Vaanar Raj Kesari ke putra hain."
+          },
+          {
+            "text": "तेज प्रताप महा जग बंदन॥",
+            "roman": "Tej prataap maha jag bandan",
+            "meaning": "Aapke tej aur veerta ko saari duniya salaam karti hai."
+          }
+        ],
+        [
+          {
+            "text": "विद्यावान गुनी अति चातुर।",
+            "roman": "Vidyavaan guni ati chaatur",
+            "meaning": "Aap gyaani aur gunvaan hain. Aap khoob samajhte hain ki kis waqt kya karna chahiye."
+          },
+          {
+            "text": "राम काज करिबे को आतुर॥",
+            "roman": "Ram kaaj karibe ko aatur",
+            "meaning": "Aap hamesha Shri Ram ka kaam karne ke liye utsuk rehte hain."
+          }
+        ],
+        [
+          {
+            "text": "प्रभु चरित्र सुनिबे को रसिया।",
+            "roman": "Prabhu charitra sunibe ko rasiya",
+            "meaning": "Aapko Shri Ram ke jeevan aur unke kaamon ki katha sunne mein bahut aanand aata hai."
+          },
+          {
+            "text": "राम लखन सीता मन बसिया॥",
+            "roman": "Ram Lakhan Sita man basiya",
+            "meaning": "Shri Ram, Lakshman ji aur Maa Sita hamesha aapke dil mein baste hain."
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Lanka se Sanjeevani tak",
+      "verses": [
+        [
+          {
+            "text": "सूक्ष्म रूप धरि सियहिं दिखावा।",
+            "roman": "Sookshma roop dhari Siyahin dikhaava",
+            "meaning": "Lanka mein aap bahut chhota roop lekar Maa Sita ke saamne aaye."
+          },
+          {
+            "text": "बिकट रूप धरि लंक जरावा॥",
+            "roman": "Bikat roop dhari Lank jaraava",
+            "meaning": "Phir aapne bhayankar roop liya aur apni jalti poonchh se Lanka mein aag laga di."
+          }
+        ],
+        [
+          {
+            "text": "भीम रूप धरि असुर सँहारे।",
+            "roman": "Bheem roop dhari asur sanhaare",
+            "meaning": "Aapne vishaal aur shaktishaali roop lekar raakshason ka vinaash kiya."
+          },
+          {
+            "text": "रामचंद्र के काज सँवारे॥",
+            "roman": "Ramchandra ke kaaj sanvaare",
+            "meaning": "Is tarah aapne Shri Ram ke saunpe hue kaam safalta se poore kiye."
+          }
+        ],
+        [
+          {
+            "text": "लाय सजीवन लखन जियाए।",
+            "roman": "Laay Sajeevan Lakhan jiyaaye",
+            "meaning": "Aap Sanjeevani booti laaye aur ghaayal Lakshman ji ki jaan bachaai."
+          },
+          {
+            "text": "श्रीरघुबीर हरषि उर लाए॥",
+            "roman": "Shri Raghubeer harashi ur laaye",
+            "meaning": "Shri Ram itne khush hue ki unhone aapko apne seene se laga liya."
+          }
+        ],
+        [
+          {
+            "text": "रघुपति कीन्ही बहुत बड़ाई।",
+            "roman": "Raghupati keenhi bahut badaai",
+            "meaning": "Shri Ram ne dil kholkar aapki taareef ki."
+          },
+          {
+            "text": "तुम मम प्रिय भरतहि सम भाई॥",
+            "roman": "Tum mam priya Bharatahi sam bhaai",
+            "meaning": "“Hanuman, tum mujhe mere bhai Bharat jitne hi pyaare ho.”"
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Shri Ram ki taareef",
+      "verses": [
+        [
+          {
+            "text": "सहस बदन तुम्हरो जस गावैं।",
+            "roman": "Sahas badan tumharo jas gaavain",
+            "meaning": "Shri Ram ne kaha, “Sheshnaag apne hazaar mukhon se tumhari mahima gaayen.”"
+          },
+          {
+            "text": "अस कहि श्रीपति कंठ लगावैं॥",
+            "roman": "As kahi Shripati kanth lagaavain",
+            "meaning": "Yeh kehkar Shripati, yaani Shri Ram ne aapko gale laga liya."
+          }
+        ],
+        [
+          {
+            "text": "सनकादिक ब्रह्मादि मुनीसा।",
+            "roman": "Sanakaadik Brahmaadi muneesa",
+            "meaning": "Sanak aur unke bhai, Brahma ji aur bade-bade rishi bhi aapke gun gaate hain."
+          },
+          {
+            "text": "नारद सारद सहित अहीसा॥",
+            "roman": "Narad Saarad sahit Aheesa",
+            "meaning": "Devarshi Narad, Maa Saraswati aur naagon ke raja Sheshnaag bhi aapki taareef karte hain."
+          }
+        ],
+        [
+          {
+            "text": "जम कुबेर दिगपाल जहाँ ते।",
+            "roman": "Jam Kuber Digpaal jahaan te",
+            "meaning": "Yamraj, Kuber aur sabhi dishaon ki raksha karne wale devta bhi aapki mahima ki thaah nahi paa sakte."
+          },
+          {
+            "text": "कबि कोबिद कहि सके कहाँ ते॥",
+            "roman": "Kabi kobid kahi sake kahaan te",
+            "meaning": "Phir bade se bada kavi ya vidvaan bhi aapki mahima ko shabdon mein poori tarah kaise bata sakta hai?"
+          }
+        ],
+        [
+          {
+            "text": "तुम उपकार सुग्रीवहिं कीन्हा।",
+            "roman": "Tum upkaar Sugreevahin keenha",
+            "meaning": "Jab Sugreev mushkil mein the, tab aapne unki bahut madad ki."
+          },
+          {
+            "text": "राम मिलाय राज पद दीन्हा॥",
+            "roman": "Ram milaay raaj pad deenha",
+            "meaning": "Aapne unhein Shri Ram se milvaaya aur unka raaj vaapas dilvaaya."
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Bhakti aur bal",
+      "verses": [
+        [
+          {
+            "text": "तुम्हरो मंत्र बिभीषन माना।",
+            "roman": "Tumharo mantra Bibheeshan maana",
+            "meaning": "Vibhishan ne aapki salaah maani aur Shri Ram ki sharan li. Yahaan “mantra” ka matlab salaah hai."
+          },
+          {
+            "text": "लंकेश्वर भए सब जग जाना॥",
+            "roman": "Lankeshwar bhaye sab jag jaana",
+            "meaning": "Saari duniya jaanti hai ki Vibhishan aage chal kar Lanka ke raja bane."
+          }
+        ],
+        [
+          {
+            "text": "जुग सहस्र जोजन पर भानू।",
+            "roman": "Jug sahasra jojan par Bhaanu",
+            "meaning": "Bhaanu, yaani Suraj, hazaaron yojan door the. Yojan doori naapne ki ek puraani unit hai."
+          },
+          {
+            "text": "लील्यो ताहि मधुर फल जानू॥",
+            "roman": "Leelyo taahi madhur phal jaanu",
+            "meaning": "Bachpan mein aapne us chamakte Suraj ko meetha phal samajhkar nigal liya."
+          }
+        ],
+        [
+          {
+            "text": "प्रभु मुद्रिका मेलि मुख माहीं।",
+            "roman": "Prabhu mudrika meli mukh maahin",
+            "meaning": "Aapne Shri Ram ki di hui angoothi apne munh mein rakh li. Yeh Maa Sita ke liye unki nishaani thi."
+          },
+          {
+            "text": "जलधि लाँघि गए अचरज नाहीं॥",
+            "roman": "Jaladhi laanghi gaye acharaj naahin",
+            "meaning": "Aap ek chhalaang mein samundar paar kar gaye. Aapki shakti dekhte hue ismein kya hairaani hai?"
+          }
+        ],
+        [
+          {
+            "text": "दुर्गम काज जगत के जेते।",
+            "roman": "Durgam kaaj jagat ke jete",
+            "meaning": "Duniya mein jitne bhi mushkil kaam hain,"
+          },
+          {
+            "text": "सुगम अनुग्रह तुम्हरे तेते॥",
+            "roman": "Sugam anugrah tumhare tete",
+            "meaning": "aapki kripa se woh sab aasaan ho jaate hain."
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Hanuman ji ki sharan",
+      "verses": [
+        [
+          {
+            "text": "राम दुआरे तुम रखवारे।",
+            "roman": "Ram duaare tum rakhvaare",
+            "meaning": "Aap Shri Ram ke darwaaze ke pehredaar hain."
+          },
+          {
+            "text": "होत न आज्ञा बिनु पैसारे॥",
+            "roman": "Hot na aagya binu paisaare",
+            "meaning": "Aapki ijazat ke bina koi andar nahi ja sakta. Bhaav hai ki aap hi bhakt ko Shri Ram tak pahunchate hain."
+          }
+        ],
+        [
+          {
+            "text": "सब सुख लहै तुम्हारी सरना।",
+            "roman": "Sab sukh lahai tumhaari sarna",
+            "meaning": "Jo aapki sharan leta hai, use har tarah ka sukh milta hai."
+          },
+          {
+            "text": "तुम रक्षक काहू को डर ना॥",
+            "roman": "Tum rakshak kaahu ko dar naa",
+            "meaning": "Jab aap khud hamaari raksha karte hain, toh phir kisi se kya darna?"
+          }
+        ],
+        [
+          {
+            "text": "आपन तेज सम्हारो आपै।",
+            "roman": "Aapan tej samhaaro aapai",
+            "meaning": "Aapki shakti itni hai ki sirf aap hi use control kar sakte hain."
+          },
+          {
+            "text": "तीनों लोक हाँक तें काँपै॥",
+            "roman": "Teenon lok haank ten kaanpai",
+            "meaning": "Aapki ek lalkaar se teenon lok kaanp uthte hain."
+          }
+        ],
+        [
+          {
+            "text": "भूत पिसाच निकट नहिं आवै।",
+            "roman": "Bhoot pisaach nikat nahin aavai",
+            "meaning": "Chalisa ke anusaar bhoot-pishaach bhi bhakt ke paas nahi aate,"
+          },
+          {
+            "text": "महाबीर जब नाम सुनावै॥",
+            "roman": "Mahabeer jab naam sunaavai",
+            "meaning": "jab woh zor se Mahaveer Hanuman ji ka naam leta hai."
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Sankat se mukti",
+      "verses": [
+        [
+          {
+            "text": "नासै रोग हरै सब पीरा।",
+            "roman": "Naasai rog harai sab peera",
+            "meaning": "Bhakt ka vishvaas hai ki uske rog aur dard door hote hain,"
+          },
+          {
+            "text": "जपत निरंतर हनुमत बीरा॥",
+            "roman": "Japat nirantar Hanumat beera",
+            "meaning": "jab woh veer Hanuman ji ka naam lagataar japta hai."
+          }
+        ],
+        [
+          {
+            "text": "संकट तें हनुमान छुड़ावै।",
+            "roman": "Sankat ten Hanuman chhudaavai",
+            "meaning": "Hanuman ji us bhakt ko mushkil se nikaalte hain,"
+          },
+          {
+            "text": "मन क्रम बचन ध्यान जो लावै॥",
+            "roman": "Man kram bachan dhyaan jo laavai",
+            "meaning": "jo apni soch, apne kaam aur apni baaton mein unka dhyaan rakhta hai."
+          }
+        ],
+        [
+          {
+            "text": "सब पर राम तपस्वी राजा।",
+            "roman": "Sab par Ram tapasvee raaja",
+            "meaning": "Shri Ram sabke raja hain. Raja hote hue bhi woh ek tapasvi ki tarah sanyam se jeete hain."
+          },
+          {
+            "text": "तिन के काज सकल तुम साजा॥",
+            "roman": "Tin ke kaaj sakal tum saaja",
+            "meaning": "Aapne unhi ke saare kaam poore kiye."
+          }
+        ],
+        [
+          {
+            "text": "और मनोरथ जो कोई लावै।",
+            "roman": "Aur manorath jo koi laavai",
+            "meaning": "Jo bhi apne dil ki koi ichchha lekar aapke paas aata hai,"
+          },
+          {
+            "text": "सोइ अमित जीवन फल पावै॥",
+            "roman": "Soi amit jeevan phal paavai",
+            "meaning": "use jeevan mein ummeed se kahin badhkar phal milta hai."
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Ram-bhakti ka vardaan",
+      "verses": [
+        [
+          {
+            "text": "चारों जुग परताप तुम्हारा।",
+            "roman": "Chaaron jug partaap tumhaara",
+            "meaning": "Satyug se lekar Treta, Dwapar aur Kalyug tak aapki mahima hai."
+          },
+          {
+            "text": "है परसिद्ध जगत उजियारा॥",
+            "roman": "Hai parasiddh jagat ujiyaara",
+            "meaning": "Aapki keerti har jagah phaili hai aur poori duniya ko roshan karti hai."
+          }
+        ],
+        [
+          {
+            "text": "साधु संत के तुम रखवारे।",
+            "roman": "Saadhu sant ke tum rakhvaare",
+            "meaning": "Aap saadhu-santon ki raksha karte hain."
+          },
+          {
+            "text": "असुर निकंदन राम दुलारे॥",
+            "roman": "Asur nikandan Ram dulaare",
+            "meaning": "Aap raakshason ka naash karte hain aur Shri Ram ko bahut pyaare hain."
+          }
+        ],
+        [
+          {
+            "text": "अष्ट सिद्धि नौ निधि के दाता।",
+            "roman": "Asht siddhi nau nidhi ke daata",
+            "meaning": "Aap aath divya shaktiyan, yaani siddhiyan, aur nau tarah ke khazaane, yaani nidhiyan, de sakte hain."
+          },
+          {
+            "text": "अस बर दीन जानकी माता॥",
+            "roman": "As bar deen Janaki Maata",
+            "meaning": "Yeh vardaan aapko Maa Janaki, yaani Sita ji ne diya tha."
+          }
+        ],
+        [
+          {
+            "text": "राम रसायन तुम्हरे पासा।",
+            "roman": "Ram rasaayan tumhare paasa",
+            "meaning": "Aapke paas Ram-bhakti ka amrit hai. Jaise amrit jeevan deta hai, waise hi Ram ka naam mann ko nayi taakat deta hai."
+          },
+          {
+            "text": "सदा रहो रघुपति के दासा॥",
+            "roman": "Sada raho Raghupati ke daasa",
+            "meaning": "Aap hamesha Shri Ram ke sevak bankar unki seva mein lage rehte hain."
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Bhakti ka phal",
+      "verses": [
+        [
+          {
+            "text": "तुम्हरे भजन राम को पावै।",
+            "roman": "Tumhare bhajan Ram ko paavai",
+            "meaning": "Jo aapki bhakti karta hai, woh Shri Ram ko paa leta hai."
+          },
+          {
+            "text": "जनम जनम के दुख बिसरावै॥",
+            "roman": "Janam janam ke dukh bisraavai",
+            "meaning": "Woh kai janmon ke dukh bhi bhool jaata hai."
+          }
+        ],
+        [
+          {
+            "text": "अंत काल रघुबर पुर जाई।",
+            "roman": "Ant kaal Raghubar pur jaai",
+            "meaning": "Jeevan ke ant mein aisa bhakt Shri Ram ke dhaam pahunchta hai."
+          },
+          {
+            "text": "जहाँ जन्म हरि भक्त कहाई॥",
+            "roman": "Jahaan janam Hari bhakt kahaai",
+            "meaning": "Dobara jahaan bhi janm le, woh Bhagwan ka bhakt kehlaata hai."
+          }
+        ],
+        [
+          {
+            "text": "और देवता चित्त न धरई।",
+            "roman": "Aur devta chitt na dharaee",
+            "meaning": "Agar bhakt kisi aur devta par apna dhyaan na bhi lagaaye,"
+          },
+          {
+            "text": "हनुमत सेइ सर्ब सुख करई॥",
+            "roman": "Hanumat sei sarb sukh karaee",
+            "meaning": "toh bhi Hanuman ji ki seva se use saare sukh mil sakte hain."
+          }
+        ],
+        [
+          {
+            "text": "संकट कटै मिटै सब पीरा।",
+            "roman": "Sankat katai mitai sab peera",
+            "meaning": "Us bhakt ki mushkilein door hoti hain aur uski saari peeda mit jaati hai,"
+          },
+          {
+            "text": "जो सुमिरै हनुमत बलबीरा॥",
+            "roman": "Jo sumirai Hanumat balbeera",
+            "meaning": "jo balvaan aur veer Hanuman ji ko dil se yaad karta hai."
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Tulsidas ji ki prarthana",
+      "verses": [
+        [
+          {
+            "text": "जय जय जय हनुमान गोसाईं।",
+            "roman": "Jai jai jai Hanuman Gosaain",
+            "meaning": "Hey Hanuman ji, mere swami, aapki baar-baar jai ho!"
+          },
+          {
+            "text": "कृपा करहु गुरुदेव की नाईं॥",
+            "roman": "Kripa karahu Gurudev ki naaien",
+            "meaning": "Jaise Guru apne shishya par kripa karke use raasta dikhaate hain, waise hi aap bhi mujhe raah dikhaaiye."
+          }
+        ],
+        [
+          {
+            "text": "जो सत बार पाठ कर कोई।",
+            "roman": "Jo sat baar paath kar koi",
+            "meaning": "Jo koi sau baar is Chalisa ka paath karta hai,"
+          },
+          {
+            "text": "छूटहि बंदि महा सुख होई॥",
+            "roman": "Chhootahi bandi maha sukh hoi",
+            "meaning": "use bandhanon se mukti aur bahut sukh milta hai. Yahaan “sat” ka arth sau hai."
+          }
+        ],
+        [
+          {
+            "text": "जो यह पढ़ै हनुमान चालीसा।",
+            "roman": "Jo yah padhai Hanuman Chalisa",
+            "meaning": "Jo bhi yeh Hanuman Chalisa padhta hai,"
+          },
+          {
+            "text": "होय सिद्धि साखी गौरीसा॥",
+            "roman": "Hoy siddhi saakhi Gaureesa",
+            "meaning": "uski saadhana safal hoti hai. Gauri ji ke pati Bhagwan Shiv khud is baat ke gawaah hain."
+          }
+        ],
+        [
+          {
+            "text": "तुलसीदास सदा हरि चेरा।",
+            "roman": "Tulsidas sada Hari chera",
+            "meaning": "Tulsidas ji kehte hain, “Main hamesha Bhagwan ka sevak hoon.”"
+          },
+          {
+            "text": "कीजै नाथ हृदय महँ डेरा॥",
+            "roman": "Keejai Naath hriday mahan dera",
+            "meaning": "Hey Hanuman ji, mere dil mein hamesha ke liye bas jaaiye."
+          }
+        ]
+      ]
+    },
+    {
+      "title": "Antim doha",
+      "verses": [
+        [
+          {
+            "text": "पवनतनय संकट हरन",
+            "roman": "Pavan tanay sankat haran",
+            "meaning": "Hey Pavanputra Hanuman ji, aap hamaare sankat door karte hain."
+          },
+          {
+            "text": "मंगल मूरति रूप।",
+            "roman": "Mangal moorati roop",
+            "meaning": "Aap khud mangal ka roop hain. Jahaan aap hain, wahaan bhalaai hai."
+          },
+          {
+            "text": "राम लखन सीता सहित",
+            "roman": "Ram Lakhan Sita sahit",
+            "meaning": "Meri prarthana hai ki aap Shri Ram, Lakshman ji aur Maa Sita ko bhi saath laayen."
+          },
+          {
+            "text": "हृदय बसहु सुर भूप॥",
+            "roman": "Hriday basahu sur bhoop",
+            "meaning": "Hey devtaon ke raja Hanuman ji, aap sab mere dil mein bas jaaiye."
+          }
+        ]
+      ]
+    }
+  ],
+  "reflection": "Shuru mein Tulsidas ji apne mann ko ek aaina kehte hain. Guru ki kripa se woh use saaf karte hain. Aathveen chaupai mein hum dekhte hain ki Hanuman ji ke dil mein Ram, Lakshman aur Sita baste hain. Ant mein Tulsidas ji prarthana karte hain ki Hanuman ji un teenon ko saath lekar unke dil mein bhi bas jaayen."
+}
